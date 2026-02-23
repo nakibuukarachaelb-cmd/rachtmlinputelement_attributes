@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <h2>The input value attribute</h2>
+  <p>The input value attribute specifies an initial value for an input field:</p>
+  <form action="car.jpg">
+    <label for="fname">First name:</label><br>
+    <input type="text" id="fname" name="fname" value="Rachael"><br>
+    <label for="lname">Last name:</label><br>
+    <input type="text" id="lname" name="lname" value="Naki"><br><br>
+    <label for="contact">Telephone contact:</label><br>
+    <input type="number" id="contact" name="contact" value="0123456"><br><br>
+    <input type="submit" value="Submit">
+  </form>
+  <h2>The readonly attribute</h2>
+  <!--specifies that the input is a read only, its field cannot be modified,
+but a user can tab to it, highlight it, & copy the text from it.
+The value of a read-only input field will be sent when submitting the form! -->
+  <form action="car.jpg">
+    <label for="fruit">Fruit name:</label><br>
+    <input type="text" id="fruit" name="fruit" value="Mango"><br>
+    <label for="plant">Plant name:</label><br>
+    <input type="text" id="plant" name="plant" value="Plantain" readonly><br><br>
+    <input type="submit">
+  </form>
+  <h2>The disabled attribute</h2>
+  <!-- specifies that an input should be disabled. The disabled field is unusable
+     & unclickable -->
+  <form action="car.jpg">
+    <label for="fruit">Fruit name:</label><br>
+    <input type="text" id="fruit" name="fruit" value="Mango" disabled><br>
+    <label for="plant">Plant name:</label><br>
+    <input type="text" id="plant" name="plant" value="Plantain" readonly><br><br>
+    <input type="submit" disabled>
+  </form>
+  <h2>The input size Attribute</h2>
+  <p>specifies the width of the characters in the input field</p>
+  <!-- the default input size is 20px -->
+  <form action="car.jpg">
+    <label for="fruit">Fruit name:</label><br>
+    <input type="text" id="fruit" name="fruit" size="20"><br>
+    <label for="quantity">Quantity needed:</label><br>
+    <input type="text" id="quantity" name="quantity" size="3"><br><br>
+    <input type="submit">
+  </form>
+  <h2>The maxlength attribute</h2>
+  <p>specifies the maximum number of characters allowed in an input field</p>
+  <!-- When a maxlength is set, the input field will not accept more than 
+   the specified number of characters but the attribute does not provide any feedback.
+   To have an alert, you must write JavaScript code. -->
+  <form action="car.jpg">
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" size="10"><br>
+    <label for="contact">Telephone contact:</label><br>
+    <input type="number" id="contact" name="contact" value="0123456" maxlength="10"><br><br>
+    <input type="submit" value="Submit">
+    <h2>Min & Max attributes</h2>
+    <form>
+      <label for="datemax">Desired date before 1999-01-01:</label>
+      <input type="date" id="datemax" name="datemax" max="1989-12-31"><br><br>
+      <label for="datemin">Date after 2004-01-01:</label>
+      <input type="date" id="datemin" name="datemin" min="2004-01-02"><br><br>
+      <label for="quantity">Quantity (between 2 and 8):</label>
+      <input type="number" id="quantity" name="quantity" min="2" max="8"><br><br>
+      <input type="submit">
+    </form>
+    <h2>The multiple attribute</h2>
+    <!-- specifies that more than one value can be entered in an input field, 
+using the ctrl key; works with files & emails -->
+    <form>
+      <label for="files">Select files</label>
+      <input type="file" id="files" name="files" multiple><br><br>
+      <label for="emails">Select emails</label>
+      <input type="email" id="emails" name="emails" multiple><br><br>
+      <input type="submit">
+      <h2>The pattern attribute</h2>
+      <!-- specifies a regular expression that the input field's value 
+   is checked against when the form is submitted, works with:
+   text, date, search, url, tel, email, and password. -->
+      <form action="Human Behavior.png">
+        <label for="absolute url">Absolute URL:</label>
+        <input type="text" id="absolute url" name="Abolute URL 
+  pattern=" http" title="Absolute URL code"><br><br>
+        <!-- seek help here -->
+        <input type="submit">
+      </form>
+      <h2>The placeholder attribute</h2>
+      <!-- specifies a short hint for the expected value, displays before a value is entered,
+works with text, search, url, number, tel, email, and password. -->
+      <form action="chicken escape.gif">
+        <label for="phone">Enter a phone number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="0752-123-789"
+          pattern="[0-9]{3}-[0-9]{3}-[0-9]{3}"><br><br>
+        <input type="submit">
+      </form>
+      <h2>The required attribute</h2>
+      <p>specifies a field that must be entered before a form is subnitted</p>
+      <!-- works with ext, search, url, tel, email, password, date pickers, 
+ number, checkbox, radio, and file. -->
+      <form action="/classes.html">
+        <label for="name">Student name:</label><br>
+        <input type="text" id="name" name="name" required><br>
+        <label for="scode">Student code:</label><br>
+        <input type="number" id="number" name="scode" required size="10"><br><br>
+        <label for="class">Class:</label><br>
+        <select id="class" name="class">
+          <option>s.1</option>
+          <option>s.2</option>
+          <option>s.3</option>
+        </select>
+        <input type="submit" value="Submit">
+      </form>
+      <h2>The step attribute</h2>
+      <p>specifies the legal number intervals for an input field</p>
+      <!-- can be used together with the max & min attributes 
+ to give create a range of legal values, works with: 
+ number, range, date, datetime-local, month, time and week. -->
+      <form action="/bookmark.html">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br>
+        <label for="score">Score:</label><br>
+        <input type="number" id="score" name="score" step="4"><br><br>
+        <!-- seek help on how step works -->
+        <input type="submit">
+      </form>
+      <h2>The autofocus attribute</h2>
+      <p>specifies that an input field should automatically get focus when the page loads</p>
+      <form action="car.jpg">
+        <label for="fruit">Fruit name:</label><br>
+        <input type="text" id="fruit" name="fruit" focus><br>
+        <label for="plant">Plant name:</label><br>
+        <input type="text" id="plant" name="plant" value="Plantain"><br><br>
+        <input type="submit">
+      </form>
+      <h2>The height & width attributes</h2>
+      <p>specify the height and width of an input type image element</p>
+      <!-- enable the server reserve space required for the image when the page is loaded.
+     If not specified the browser does not know the size of the image, & cannot reserve 
+     the appropriate space to it, making the page layout to change while loading the images. -->
+      <form action="/myimagestrial/workplace.jpg">
+        <label for="fruit">Fruit name:</label><br>
+        <input type="text" id="fruit" name="fruit" focus><br>
+        <label for="plant">Plant name:</label><br>
+        <input type="text" id="plant" name="plant" value="Plantain"><br><br>
+        <input type="image" src="/myimagestrial/workplace.jpg" alt="Submit" width="100" height="55">
+      </form>
+      <h2>The list attribute</h2>
+      <p>contains pre-defined options for an input element</p>
+      <form action="Picture1.jpg" target="_self" method="get">
+        <input list="Technical & Science subjects">
+        <datalist id="Technical & Science subjects">
+          <option value="Physics">
+          <option value="Chemistry">
+          <option value="Biology">
+          <option value="Mathematics">
+          <option value="Geography">
+          <option value="Agriculture">
+          <option value="Technical Drawing">
+          <option value="Fine Art">
+          <option value="Electrical Installation">
+        </datalist>
+        <input type="date" value="Sumbission date">
+        <input type="submit" value="Submit">
+      </form>
+      <h2>The autocomplete attribute</h2>
+      <p>specifies whether a form or an input field should have autocomplete on or off.</p>
+      <!-- the browser can hence predict the value as typing is started.
+     The autocomplete attribute works with the form & input elements for:
+     text, search, url, tel, email, password, datepickers, range, and color. -->
+      <form action="/person1.jpg" autocomplete="on">
+        <label for="fname">First name:</label><br>
+        <input type="text" id="fname" name="fname"><br>
+        <label for="lname">Last name:</label><br>
+        <input type="text" id="lname" name="lname"><br><br>
+        <label for="email">Email address:</label><br>
+        <input type="text" id="email" name="email" autocomplete="on"><br><br>
+        <input type="submit" value="Submit">
+      </form>
+</body>
+</html>
